@@ -1,0 +1,50 @@
+=== CHROMA COLLECTION BROWSER ===
+Collection: lens_quality_kb
+Embedder: gemini-embedding-001:768
+Storage: /home/zh24a/ai-agents/lab02-knowledge/kb-agent/chroma_data
+Records: 58
+Indexed notes: 16
+
+=== COLLECTION METADATA ===
+{
+  "embedder": "gemini-embedding-001:768"
+}
+
+=== CHUNKS BY NOTE ===
+  4 | Дефекти/Вибоїни.md
+  3 | Дефекти/Забруднення та включення.md
+  4 | Дефекти/Подряпини.md
+  3 | Дефекти/Тріщини та сколи.md
+  3 | Методи контролю/Контроль контуру лінзи.md
+  3 | Методи контролю/Контроль у прохідному світлі.md
+  3 | Методи контролю/Оптична мікроскопія.md
+  4 | Методи контролю/Темнопольне освітлення.md
+  4 | Обробка зображень/Визначення контуру лінзи.md
+  3 | Обробка зображень/Морфологічні операції.md
+  4 | Обробка зображень/Попередня обробка зображень.md
+  4 | Обробка зображень/Сегментація дефектів.md
+  4 | Проєктні рішення/Архітектура системи.md
+  4 | Проєктні рішення/Групування дефектів.md
+  4 | Проєктні рішення/Критерії оцінювання алгоритму.md
+  4 | Проєктні рішення/Маскування затискачів.md
+
+=== RECORD PREVIEW ===
+
+Record 1
+ID: e7dac567e21c850fc2c934dd83f8fef6b31974f9ea6d4beb4ba7ad239b0ff092
+Document: > a component with a 0.4mm diameter dig is represented with a dig number of 40
+Metadata:
+{
+  "title": "Вибоїни",
+  "heading": "Ключові положення > Цитата з джерела",
+  "tags": [
+    "дефекти",
+    "поверхня"
+  ],
+  "ordinal": 0,
+  "note_hash": "daec834258f8ab86b68063d8fca0aec4d6b3c7c69002b3cb72f5de6b69a36962",
+  "path": "Дефекти/Вибоїни.md"
+}
+
+Embedding calls: 0
+Status: OK

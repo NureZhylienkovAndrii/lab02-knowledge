@@ -1,0 +1,87 @@
+
+=================================================================
+FILE: agent-01-project-parameters.json
+=================================================================
+finished: True
+searched: True
+steps: 3
+llm_calls: 3
+tool_calls: 2
+search_calls: 1
+read_calls: 1
+embedding_calls: 1
+not_found: 0
+citations: 3
+unknown_citations: []
+rejected_actions: 0
+actions: ['search_knowledge', 'read_note', 'finish']
+seconds: 3.283
+valid: True
+
+=================================================================
+FILE: agent-02-comparison.json
+=================================================================
+finished: True
+searched: True
+steps: 2
+llm_calls: 2
+tool_calls: 1
+search_calls: 1
+read_calls: 0
+embedding_calls: 1
+not_found: 0
+citations: 4
+unknown_citations: []
+rejected_actions: 0
+actions: ['search_knowledge', 'finish']
+seconds: 3.031
+valid: True
+
+=================================================================
+FILE: agent-03-synthesis.json
+=================================================================
+finished: True
+searched: True
+steps: 4
+llm_calls: 4
+tool_calls: 3
+search_calls: 2
+read_calls: 1
+embedding_calls: 2
+not_found: 0
+citations: 7
+unknown_citations: []
+rejected_actions: 0
+actions: ['search_knowledge', 'search_knowledge', 'read_note', 'finish']
+seconds: 5.072
+valid: True
+
+=================================================================
+FILE: agent-04-not-found.json
+=================================================================
+finished: True
+searched: True
+steps: 3
+llm_calls: 3
+tool_calls: 2
+search_calls: 2
+read_calls: 0
+embedding_calls: 2
+not_found: 2
+citations: 0
+unknown_citations: []
+rejected_actions: 0
+actions: ['search_knowledge', 'search_knowledge', 'finish']
+seconds: 2.994
+valid: True
+
+=== TRACE VERIFICATION SUMMARY ===
+Total traces: 4
+Valid traces: 4
+Multistep traces: 3
+Unknown citations: 0
+Total LLM calls: 12
+Total tool calls: 8
+Average time: 3.595
+Status: OK
+Report: /home/zh24a/ai-agents/lab02-knowledge/docs/experiments/agent-trace-summary.json

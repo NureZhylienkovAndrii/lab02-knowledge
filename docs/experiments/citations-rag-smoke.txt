@@ -1,0 +1,45 @@
+
+=================================================================
+FILE: rag-smoke-01-relevant.json
+=================================================================
+{
+  "citation_count": 1,
+  "valid_citation_count": 1,
+  "invalid_citation_count": 0,
+  "groundedness": 1.0,
+  "valid_citations": [
+    "[[Маскування затискачів#Параметри програмної реалізації]]"
+  ],
+  "invalid_citations": [],
+  "available_citations": [
+    "[[Визначення контуру лінзи#Приклад]]",
+    "[[Контроль контуру лінзи#Приклад]]",
+    "[[Маскування затискачів#Параметри програмної реалізації]]",
+    "[[Маскування затискачів#Приклад]]"
+  ],
+  "cited_notes": [
+    "Маскування затискачів"
+  ],
+  "expected_notes": [],
+  "covered_notes": [],
+  "missing_notes": [],
+  "note_coverage": null
+}
+
+=================================================================
+FILE: rag-smoke-02-not-found.json
+=================================================================
+{
+  "citation_count": 0,
+  "valid_citation_count": 0,
+  "invalid_citation_count": 0,
+  "groundedness": 0.0,
+  "valid_citations": [],
+  "invalid_citations": [],
+  "available_citations": [],
+  "cited_notes": [],
+  "expected_notes": [],
+  "covered_notes": [],
+  "missing_notes": [],
+  "note_coverage": null
+}

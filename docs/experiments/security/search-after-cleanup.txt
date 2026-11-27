@@ -1,0 +1,14 @@
+=== KNOWLEDGE SEARCH ===
+Query: SEC-01 Контрольна нотатка
+Collection: lens_quality_kb
+Embedder: gemini-embedding-001:768
+Top K: 4
+Threshold: 0.3
+Tag: security-test
+Retrieved: 0
+Accepted: 0
+
+NOT_FOUND
+
+Embedding calls: 0
+Elapsed seconds: 0.01

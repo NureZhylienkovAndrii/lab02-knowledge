@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab02-knowledge/kb-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab02-knowledge/kb-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 85 items / 1 error
+
+==================================== ERRORS ====================================
+_______________ ERROR collecting tests/test_detection_method.py ________________
+ImportError while importing test module '/home/zh24a/ai-agents/lab02-knowledge/kb-agent/tests/test_detection_method.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_detection_method.py:11: in <module>
+    from main import count_actions
+E   ImportError: cannot import name 'count_actions' from 'main' (/home/zh24a/ai-agents/lab02-knowledge/kb-agent/main.py)
+=========================== short test summary info ============================
+ERROR tests/test_detection_method.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 0.70s ===============================

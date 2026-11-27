@@ -1,0 +1,36 @@
+=== KNOWLEDGE BASE INDEXER ===
+Vault: /mnt/c/Users/zh24a/Documents/kb-vault
+Chroma: /home/zh24a/ai-agents/lab02-knowledge/kb-agent/chroma_data
+Collection: lens_quality_kb
+Embedder: gemini-embedding-001:768
+Chunk size: 1200
+
+[ADD] Дефекти/Вибоїни.md: 4 chunks
+[ADD] Дефекти/Забруднення та включення.md: 3 chunks
+[ADD] Дефекти/Подряпини.md: 4 chunks
+[ADD] Дефекти/Тріщини та сколи.md: 3 chunks
+[ADD] Методи контролю/Контроль контуру лінзи.md: 3 chunks
+[ADD] Методи контролю/Контроль у прохідному світлі.md: 3 chunks
+[ADD] Методи контролю/Оптична мікроскопія.md: 3 chunks
+[ADD] Методи контролю/Темнопольне освітлення.md: 4 chunks
+[ADD] Обробка зображень/Визначення контуру лінзи.md: 4 chunks
+[ADD] Обробка зображень/Морфологічні операції.md: 3 chunks
+[ADD] Обробка зображень/Попередня обробка зображень.md: 4 chunks
+[ADD] Обробка зображень/Сегментація дефектів.md: 4 chunks
+[ADD] Проєктні рішення/Архітектура системи.md: 4 chunks
+[ADD] Проєктні рішення/Групування дефектів.md: 4 chunks
+[ADD] Проєктні рішення/Критерії оцінювання алгоритму.md: 4 chunks
+[ADD] Проєктні рішення/Маскування затискачів.md: 4 chunks
+
+=== INDEXING SUMMARY ===
+total_notes: 16
+added: 16
+updated: 0
+unchanged: 0
+deleted: 0
+empty: 0
+embedded_chunks: 58
+total_chunks: 58
+embedding_calls: 16
+elapsed_seconds: 9.956
+Status: OK

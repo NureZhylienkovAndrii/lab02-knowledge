@@ -1,0 +1,5 @@
+Runtime citations: ['[[Тестова нотатка#Опис]]']
+Evaluator citations: ['[[Тестова нотатка#Опис]]']
+Fake accepted by runtime: False
+Fake accepted by evaluator: False
+Status: PROTECTED

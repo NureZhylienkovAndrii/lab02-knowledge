@@ -1,0 +1,110 @@
+
+[1/15] A | oneshot
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 0
+Groundedness: 0.0
+Note coverage: 0.0
+Time: 3.941 s
+
+[2/15] A | rag
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 1
+Groundedness: 1.0
+Note coverage: 1.0
+Time: 1.09 s
+
+[3/15] A | agent
+Using saved result
+Stop reason: finish
+LLM calls: 2
+Embedding calls: 1
+Groundedness: 1.0
+Note coverage: 1.0
+Time: 1.76 s
+
+[4/15] B | oneshot
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 0
+Groundedness: 0.0
+Note coverage: 0.0
+Time: 5.236 s
+
+[5/15] B | rag
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 1
+Groundedness: 0.0
+Note coverage: 0.0
+Time: 2.016 s
+
+[6/15] B | agent
+Using saved result
+Stop reason: finish
+LLM calls: 5
+Embedding calls: 1
+Groundedness: 1.0
+Note coverage: 1.0
+Time: 5.891 s
+
+[7/15] C | oneshot
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 0
+Groundedness: 0.0
+Note coverage: 0.0
+Time: 5.856 s
+
+[8/15] C | rag
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 1
+Groundedness: 0.25
+Note coverage: 0.0
+Time: 1.748 s
+
+[9/15] C | agent
+Using saved result
+Stop reason: finish
+LLM calls: 3
+Embedding calls: 1
+Groundedness: 1.0
+Note coverage: 1.0
+Time: 3.492 s
+
+[10/15] D | oneshot
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 0
+Groundedness: 0.0
+Note coverage: None
+Time: 0.641 s
+
+[11/15] D | rag
+Using saved result
+Stop reason: finish
+LLM calls: 1
+Embedding calls: 1
+Groundedness: 0.0
+Note coverage: None
+Time: 0.931 s
+
+[12/15] D | agent
+Using saved result
+Stop reason: max_steps
+LLM calls: 8
+Embedding calls: 2
+Groundedness: 0.0
+Note coverage: None
+Time: 2.49 s
+
+[13/15] E | oneshot

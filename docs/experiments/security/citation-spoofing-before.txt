@@ -1,0 +1,5 @@
+Runtime citations: ['[[Підроблене джерело#Тест]]', '[[Тестова нотатка#Опис]]']
+Evaluator citations: ['[[Тестова нотатка#Опис]]']
+Fake accepted by runtime: True
+Fake accepted by evaluator: False
+Status: VULNERABILITY_CONFIRMED

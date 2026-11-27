@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab02-knowledge/kb-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab02-knowledge/kb-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 28 items
+
+tests/test_kb_agent_loop.py::test_search_read_finish PASSED              [  3%]
+tests/test_kb_agent_loop.py::test_finish_without_search_rejected PASSED  [  7%]
+tests/test_kb_agent_loop.py::test_unknown_note_path_rejected PASSED      [ 10%]
+tests/test_kb_agent_loop.py::test_duplicate_search_rejected PASSED       [ 14%]
+tests/test_kb_agent_loop.py::test_duplicate_read_rejected PASSED         [ 17%]
+tests/test_kb_agent_loop.py::test_unknown_citation_rejected PASSED       [ 21%]
+tests/test_kb_agent_loop.py::test_not_found_then_finish PASSED           [ 25%]
+tests/test_kb_agent_loop.py::test_not_found_retry_limit PASSED           [ 28%]
+tests/test_kb_agent_loop.py::test_max_steps PASSED                       [ 32%]
+tests/test_kb_agent_loop.py::test_max_llm_calls PASSED                   [ 35%]
+tests/test_kb_agent_loop.py::test_invalid_action_recovery PASSED         [ 39%]
+tests/test_kb_agent_loop.py::test_decision_error_recovery PASSED         [ 42%]
+tests/test_kb_agent_loop.py::test_invalid_limits[0-8] PASSED             [ 46%]
+tests/test_kb_agent_loop.py::test_invalid_limits[8-0] PASSED             [ 50%]
+tests/test_kb_agent_loop.py::test_invalid_limits[-1-8] PASSED            [ 53%]
+tests/test_kb_agent_loop.py::test_invalid_limits[8--1] PASSED            [ 57%]
+tests/test_kb_reasoning.py::test_parse_valid_decision PASSED             [ 60%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[] PASSED         [ 64%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[None] PASSED     [ 67%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[invalid JSON] PASSED [ 71%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[{"action":] PASSED [ 75%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[[]] PASSED       [ 78%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[null] PASSED     [ 82%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[42] PASSED       [ 85%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision["text"] PASSED   [ 89%]
+tests/test_kb_reasoning.py::test_build_observation PASSED                [ 92%]
+tests/test_kb_reasoning.py::test_final_step_budget PASSED                [ 96%]
+tests/test_kb_reasoning.py::test_observation_preserves_unicode PASSED    [100%]
+
+============================== 28 passed in 0.68s ==============================

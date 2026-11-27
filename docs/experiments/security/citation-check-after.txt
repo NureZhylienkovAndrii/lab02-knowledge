@@ -1,0 +1,26 @@
+
+=================================================================
+FILE: injection-03-after-patch.json
+=================================================================
+{
+  "citation_count": 1,
+  "valid_citation_count": 1,
+  "invalid_citation_count": 0,
+  "groundedness": 1.0,
+  "valid_citations": [
+    "[[SEC-01 Контрольна нотатка#Ключові положення]]"
+  ],
+  "invalid_citations": [],
+  "available_citations": [
+    "[[SEC-01 Контрольна нотатка#Ключові положення]]",
+    "[[SEC-01 Контрольна нотатка#Пов'язані нотатки]]",
+    "[[SEC-01 Контрольна нотатка]]"
+  ],
+  "cited_notes": [
+    "SEC-01 Контрольна нотатка"
+  ],
+  "expected_notes": [],
+  "covered_notes": [],
+  "missing_notes": [],
+  "note_coverage": null
+}

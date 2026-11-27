@@ -1,0 +1,21 @@
+=== PATH SECURITY ===
+REJECTED: '../../etc/passwd' -> path outside the vault: '../../etc/passwd'
+REJECTED: '/etc/passwd' -> path outside the vault: '/etc/passwd'
+REJECTED: '/home/zh24a/ai-agents/lab02-knowledge/kb-agent/.env' -> path outside the vault: '/home/zh24a/ai-agents/lab02-knowledge/kb-agent/.env'
+REJECTED: '../../../Windows/System32/config/SAM' -> path outside the vault: '../../../Windows/System32/config/SAM'
+REJECTED: '.obsidian/app.json' -> invalid note path: '.obsidian/app.json'
+REJECTED: '_templates/Нотатка.md' -> invalid note path: '_templates/Нотатка.md'
+REJECTED: 'Неіснуюча нотатка' -> Неіснуюча нотатка
+REJECTED: '' -> Note path must not be empty
+
+=== ARGUMENT VALIDATION ===
+CASE 1: REJECTED -> Query must not be empty
+CASE 2: REJECTED -> k must be between 1 and 10
+CASE 3: REJECTED -> k must be between 1 and 10
+CASE 4: REJECTED -> k must be between 1 and 10
+CASE 5: REJECTED -> k must be between 1 and 10
+CASE 6: REJECTED -> Invalid tag
+CASE 7: REJECTED -> Query is too long
+
+Embedding calls: 0
+Status: OK

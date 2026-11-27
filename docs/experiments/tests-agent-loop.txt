@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab02-knowledge/kb-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab02-knowledge/kb-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 16 items
+
+tests/test_kb_agent_loop.py::test_search_read_finish PASSED              [  6%]
+tests/test_kb_agent_loop.py::test_finish_without_search_rejected PASSED  [ 12%]
+tests/test_kb_agent_loop.py::test_unknown_note_path_rejected PASSED      [ 18%]
+tests/test_kb_agent_loop.py::test_duplicate_search_rejected PASSED       [ 25%]
+tests/test_kb_agent_loop.py::test_duplicate_read_rejected PASSED         [ 31%]
+tests/test_kb_agent_loop.py::test_unknown_citation_rejected PASSED       [ 37%]
+tests/test_kb_agent_loop.py::test_not_found_then_finish PASSED           [ 43%]
+tests/test_kb_agent_loop.py::test_not_found_retry_limit PASSED           [ 50%]
+tests/test_kb_agent_loop.py::test_max_steps PASSED                       [ 56%]
+tests/test_kb_agent_loop.py::test_max_llm_calls PASSED                   [ 62%]
+tests/test_kb_agent_loop.py::test_invalid_action_recovery PASSED         [ 68%]
+tests/test_kb_agent_loop.py::test_decision_error_recovery PASSED         [ 75%]
+tests/test_kb_agent_loop.py::test_invalid_limits[0-8] PASSED             [ 81%]
+tests/test_kb_agent_loop.py::test_invalid_limits[8-0] PASSED             [ 87%]
+tests/test_kb_agent_loop.py::test_invalid_limits[-1-8] PASSED            [ 93%]
+tests/test_kb_agent_loop.py::test_invalid_limits[8--1] PASSED            [100%]
+
+============================== 16 passed in 0.75s ==============================

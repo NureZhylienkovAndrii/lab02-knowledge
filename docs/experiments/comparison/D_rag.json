@@ -1,0 +1,61 @@
+{
+  "mode": "rag",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Яка точна довжина хвилі лазера використовується в інтерферометричній установці контролю лінз у моєму проєкті? Назви конкретне числове значення в нанометрах.",
+  "embedder": "gemini-embedding-001:768",
+  "collection": "lens_quality_kb",
+  "top_k": 4,
+  "max_distance": 0.3,
+  "indexed_chunks": 58,
+  "final_answer": "У наданій базі знань немає інформації про точну довжину хвилі лазера, що використовується в інтерферометричній установці контролю лінз у вашому проєкті (NOT_FOUND: У базі знань не знайдено фрагментів, що відповідають порогу релевантності) [Knowledge Context].",
+  "stop_reason": "finish",
+  "steps": 2,
+  "llm_calls": 1,
+  "tool_calls": 1,
+  "search_calls": 1,
+  "read_calls": 0,
+  "not_found_count": 1,
+  "available_paths": [],
+  "read_paths": [],
+  "available_citations": [],
+  "observations": [
+    "NOT_FOUND\nУ базі знань не знайдено фрагментів, що відповідають порогу релевантності."
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "Яка точна довжина хвилі лазера використовується в інтерферометричній установці контролю лінз у моєму проєкті? Назви конкретне числове значення в нанометрах."
+      },
+      "observation": "NOT_FOUND\nУ базі знань не знайдено фрагментів, що відповідають порогу релевантності."
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "У наданій базі знань немає інформації про точну довжину хвилі лазера, що використовується в інтерферометричній установці контролю лінз у вашому проєкті (NOT_FOUND: У базі знань не знайдено фрагментів, що відповідають порогу релевантності) [Knowledge Context]."
+      },
+      "observation": null
+    }
+  ],
+  "embedding_calls": 1,
+  "seconds": 0.931,
+  "id": "D",
+  "type": "out_of_knowledge",
+  "expected_notes": [],
+  "citation_evaluation": {
+    "citation_count": 0,
+    "valid_citation_count": 0,
+    "invalid_citation_count": 0,
+    "groundedness": 0.0,
+    "valid_citations": [],
+    "invalid_citations": [],
+    "available_citations": [],
+    "cited_notes": [],
+    "expected_notes": [],
+    "covered_notes": [],
+    "missing_notes": [],
+    "note_coverage": null
+  }
+}

@@ -1,0 +1,85 @@
+=== RETRIEVAL EVALUATION ===
+Collection: lens_quality_kb
+Embedder: gemini-embedding-001:768
+Stored chunks: 58
+Queries: 20
+Top K: 4
+Current threshold: 0.3
+
+R01 | rank=   1 | distance=0.18978095054626465 | Як оцінюється показник scratch у специфікації якості оптичної поверхні?
+R02 | rank=   1 | distance=0.20645076036453247 | Як визначається числове позначення dig за фізичним діаметром пошкодження?
+R03 | rank=   1 | distance=0.21687030792236328 | Чим відрізняється порушення цілісності матеріалу від втрати частини краю оптичного елемента?
+R04 | rank=   1 | distance=0.25737255811691284 | Чим відрізняються частинки на поверхні скла від внутрішніх неоднорідностей матеріалу?
+R05 | rank=   1 | distance=0.20615911483764648 | Який метод освітлення дозволяє спостерігати світлі неоднорідності на темному фоні?
+R06 | rank=   1 | distance=0.2258617877960205 | Який метод дозволяє додатково досліджувати локальні неоднорідності за допомогою збільшеного зображення?
+R07 | rank=   1 | distance=0.265139102935791 | Як досліджувати прозорий оптичний матеріал за допомогою світла, що проходить крізь нього?
+R08 | rank=   1 | distance=0.2813253402709961 | Для чого необхідно відокремлювати геометричну межу оптичного елемента від фону?
+R09 | rank=   1 | distance=0.2745565176010132 | Які операції застосовуються для підготовки цифрового зображення перед пошуком дефектів?
+R10 | rank=   1 | distance=0.19874215126037598 | Як радіальний пошук граничних точок та апроксимація еліпсом використовуються для знаходження межі лінзи?
+R11 | rank=   2 | distance=0.2711871266365051 | Як виділити підозрілі області поверхні та сформувати бінарну маску пошкоджень?
+R12 | rank=   1 | distance=0.2631337642669678 | Які операції дозволяють усувати дрібні шумові області та заповнювати розриви бінарної маски?
+R13 | rank=   1 | distance=0.22060352563858032 | З яких програмних компонентів складається розроблена система контролю якості оптичних лінз?
+R14 | rank=   1 | distance=0.22789287567138672 | Які коефіцієнти використовуються для внутрішньої еліптичної області та області пошуку подряпин?
+R15 | rank=   1 | distance=0.2663975954055786 | Як об'єднати близько розташовані області пошкоджень в один результат виявлення?
+R16 | rank=   1 | distance=0.22873657941818237 | Які метрики дозволяють оцінити кількість пропущених дефектів і хибних спрацювань алгоритму?
+R17 | rank=None | distance=0.483334481716156 | Який рецепт приготування українського борщу?
+R18 | rank=None | distance=0.4613979458808899 | Як налаштувати реплікацію бази даних PostgreSQL?
+R19 | rank=None | distance=0.3492017984390259 | Яка точна довжина хвилі лазера використовується в інтерферометричній установці контролю лінз?
+R20 | rank=None | distance=0.3677513003349304 | Який конкретний показник заломлення оптичного скла використовується у виробництві досліджуваних лінз?
+
+=== METRICS ===
+Hit@4: 1.0000
+MRR: 0.9688
+Correct accepted: 16 / 16
+Out-of-scope accepted: 0 / 4
+Embedding calls: 20
+Elapsed seconds: 6.275
+
+=== CALIBRATION DATA ===
+R01 | rank=   1 | best=0.189781 | correct=0.189781 | accepted=True
+R02 | rank=   1 | best=0.206451 | correct=0.206451 | accepted=True
+R03 | rank=   1 | best=0.216870 | correct=0.216870 | accepted=True
+R04 | rank=   1 | best=0.257373 | correct=0.257373 | accepted=True
+R05 | rank=   1 | best=0.206159 | correct=0.206159 | accepted=True
+R06 | rank=   1 | best=0.225862 | correct=0.225862 | accepted=True
+R07 | rank=   1 | best=0.265139 | correct=0.265139 | accepted=True
+R08 | rank=   1 | best=0.281325 | correct=0.281325 | accepted=True
+R09 | rank=   1 | best=0.274557 | correct=0.274557 | accepted=True
+R10 | rank=   1 | best=0.198742 | correct=0.198742 | accepted=True
+R11 | rank=   2 | best=0.271187 | correct=0.286983 | accepted=True
+R12 | rank=   1 | best=0.263134 | correct=0.263134 | accepted=True
+R13 | rank=   1 | best=0.220604 | correct=0.220604 | accepted=True
+R14 | rank=   1 | best=0.227893 | correct=0.227893 | accepted=True
+R15 | rank=   1 | best=0.266398 | correct=0.266398 | accepted=True
+R16 | rank=   1 | best=0.228737 | correct=0.228737 | accepted=True
+R17 | rank=None | best=0.483334 | correct=       - | accepted=False
+R18 | rank=None | best=0.461398 | correct=       - | accepted=False
+R19 | rank=None | best=0.349202 | correct=       - | accepted=False
+R20 | rank=None | best=0.367751 | correct=       - | accepted=False
+
+=== THRESHOLD COMPARISON ===
+ Threshold  Correct   Missed    False  Rejected    Score
+      0.20        2       14        0         4   0.5625
+      0.25        9        7        0         4   0.7812
+      0.30       16        0        0         4   1.0000
+      0.35       16        0        1         3   0.8750
+      0.40       16        0        2         2   0.7500
+      0.45       16        0        2         2   0.7500
+      0.50       16        0        4         0   0.5000
+      0.55       16        0        4         0   0.5000
+      0.60       16        0        4         0   0.5000
+      0.65       16        0        4         0   0.5000
+      0.70       16        0        4         0   0.5000
+      0.75       16        0        4         0   0.5000
+      0.80       16        0        4         0   0.5000
+
+Recommended threshold: 0.3
+
+=== DISTANCE SEPARATION ===
+Maximum correct distance: 0.286983
+Minimum out-of-scope distance: 0.349202
+Perfect separation: YES
+Midpoint threshold: 0.318092
+
+Results saved: /home/zh24a/ai-agents/lab02-knowledge/kb-agent/eval/results.json
+Status: OK

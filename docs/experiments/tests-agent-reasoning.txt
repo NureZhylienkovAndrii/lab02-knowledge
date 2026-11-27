@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab02-knowledge/kb-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab02-knowledge/kb-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 12 items
+
+tests/test_kb_reasoning.py::test_parse_valid_decision PASSED             [  8%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[] PASSED         [ 16%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[None] PASSED     [ 25%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[invalid JSON] PASSED [ 33%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[{"action":] PASSED [ 41%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[[]] PASSED       [ 50%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[null] PASSED     [ 58%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision[42] PASSED       [ 66%]
+tests/test_kb_reasoning.py::test_parse_invalid_decision["text"] PASSED   [ 75%]
+tests/test_kb_reasoning.py::test_build_observation PASSED                [ 83%]
+tests/test_kb_reasoning.py::test_final_step_budget PASSED                [ 91%]
+tests/test_kb_reasoning.py::test_observation_preserves_unicode PASSED    [100%]
+
+============================== 12 passed in 0.30s ==============================
